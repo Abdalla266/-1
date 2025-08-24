@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الرشيدي P2P | شدات ببجي</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Tajawal', sans-serif; }
+    body { background:#121212; color:#fff; }
+    a { text-decoration:none; color:#fff; }
+    header { background:#1f1f1f; padding:20px 0; text-align:center; }
+    header h1 { color:#FFD700; font-size:2rem; margin-bottom:5px; }
+    header p { font-size:1rem; color:#ccc; }
+    .banner { background:#0d0d0d url('https://i.imgur.com/4XvG1uB.jpg') no-repeat center/cover; padding:60px 20px; text-align:center; }
+    .banner h2 { font-size:2rem; color:#FFD700; margin-bottom:15px; }
+    .banner p { font-size:1.2rem; margin-bottom:20px; }
+    .btn-main { background:#FFD700; color:#000; padding:12px 25px; border:none; border-radius:5px; font-weight:700; cursor:pointer; }
+    .packages { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; padding:50px 20px; }
+    .card { background:#1f1f1f; padding:25px; border-radius:10px; width:220px; text-align:center; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+    .card h3 { color:#FFD700; margin-bottom:10px; }
+    .card p { margin-bottom:15px; font-size:1rem; }
+    .order { background:#0d0d0d; padding:50px 20px; text-align:center; }
+    .order input, .order select { padding:12px; margin:10px 0; width:80%; border-radius:5px; border:none; font-size:1rem; }
+    .order button { background:#FFD700; color:#000; padding:12px 25px; border:none; border-radius:5px; font-weight:700; cursor:pointer; margin-top:10px; }
+    footer { background:#1f1f1f; text-align:center; padding:20px; color:#ccc; margin-top:30px; font-size:0.9rem; }
+    @media(max-width:600px){ .packages{flex-direction:column;align-items:center;} .order input, .order select{width:100%;} }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🔥 الرشيدي P2P | شدات ببجي 🔥</h1>
+  <p>وجهتك الموثوقة لشحن شدات ببجي بأمان وسرعة!</p>
+</header>
+
+<section class="banner">
+  <h2>ابدأ الشحن الآن</h2>
+  <p>اختر باقتك المفضلة واملأ رقم اللاعب</p>
+  <button class="btn-main" onclick="document.getElementById('orderForm').scrollIntoView({behavior:'smooth'})">اختر باقتك الآن</button>
+</section>
+
+<section class="packages">
+  <div class="card">
+    <h3>325 شدة</h3>
+    <p>20,000 بنكك</p>
+    <a href="https://wa.me/249114842129?text=السلام عليكم ✨ أرغب بشراء باقة 325 شدة (20,000 بنكك) رقم اللاعب: " target="_blank" class="btn-main">شراء عبر واتساب</a>
+  </div>
+  <div class="card">
+    <h3>660 شدة</h3>
+    <p>40,000 بنكك</p>
+    <a href="https://wa.me/249114842129?text=السلام عليكم ✨ أرغب بشراء باقة 660 شدة (40,000 بنكك) رقم اللاعب: " target="_blank" class="btn-main">شراء عبر واتساب</a>
+  </div>
+  <div class="card">
+    <h3>1800 شدة</h3>
+    <p>100,000 بنكك</p>
+    <a href="https://wa.me/249114842129?text=السلام عليكم ✨ أرغب بشراء باقة 1800 شدة (100,000 بنكك) رقم اللاعب: " target="_blank" class="btn-main">شراء عبر واتساب</a>
+  </div>
+  <div class="card">
+    <h3>3850 شدة</h3>
+    <p>200,000 بنكك</p>
+    <a href="https://wa.me/249114842129?text=السلام عليكم ✨ أرغب بشراء باقة 3850 شدة (200,000 بنكك) رقم اللاعب: " target="_blank" class="btn-main">شراء عبر واتساب</a>
+  </div>
+  <div class="card">
+    <h3>8100 شدة</h3>
+    <p>400,000 بنكك</p>
+    <a href="https://wa.me/249114842129?text=السلام عليكم ✨ أرغب بشراء باقة 8100 شدة (400,000 بنكك) رقم اللاعب: " target="_blank" class="btn-main">شراء عبر واتساب</a>
+  </div>
+</section>
+
+<section class="order" id="orderForm">
+  <h2>أدخل رقم اللاعب (Player ID)</h2>
+  <input type="text" id="playerID" placeholder="رقم اللاعب">
+  <select id="packageSelect">
+    <option value="325 شدة (20,000 بنكك)">325 شدة (20,000 بنكك)</option>
+    <option value="660 شدة (40,000 بنكك)">660 شدة (40,000 بنكك)</option>
+    <option value="1800 شدة (100,000 بنكك)">1800 شدة (100,000 بنكك)</option>
+    <option value="3850 شدة (200,000 بنكك)">3850 شدة (200,000 بنكك)</option>
+    <option value="8100 شدة (400,000 بنكك)">8100 شدة (400,000 بنكك)</option>
+  </select>
+  <button onclick="sendWhatsApp()">إرسال الطلب عبر واتساب</button>
+</section>
+
+<footer>
+  © 2025 الرشيدي P2P. جميع الحقوق محفوظة.
+</footer>
+
+<script>
+  function sendWhatsApp(){
+    var playerID = document.getElementById('playerID').value;
+    var packageName = document.getElementById('packageSelect').value;
+    if(playerID === ''){
+      alert('الرجاء إدخال رقم اللاعب للمتابعة.');
+      return;
+    }
+    var url = 'https://wa.me/249114842129?text=' + encodeURIComponent('السلام عليكم ✨\nأرغب بشراء باقة ' + packageName + '\nرقم اللاعب: ' + playerID);
+    window.open(url, '_blank');
+  }
+</script>
+
+</body>
+</html>
